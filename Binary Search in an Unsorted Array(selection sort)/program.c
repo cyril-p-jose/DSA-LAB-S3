@@ -14,7 +14,7 @@ int main(){
         scanf("%d", &a[i]);
     }
 
-    // Sort array in ascending order using Selection sort
+    // Sort array in ascending order using interchange sort
     for(i=0;i<n-1;i++){
         for(j=i+1;j<n;j++){
             if(a[i]>a[j]){
