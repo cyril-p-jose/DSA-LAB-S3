@@ -3,7 +3,8 @@
 
 int main(){
 
-        int adj[MAX][MAX],visited[MAX],queue[MAX];
+        int adj[MAX][MAX], visited[MAX] = {0}, queue[MAX];
+
         int n,start,i,j;
         int front=0,rear=-1;
     
